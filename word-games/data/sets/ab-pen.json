@@ -1,0 +1,68 @@
+{
+  "id": "ab-pen",
+  "title": "Pen",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "pen",
+      "ko": "펜",
+      "image": "🖊️"
+    },
+    {
+      "en": "pet",
+      "ko": "반려동물",
+      "image": "🐕"
+    },
+    {
+      "en": "peg",
+      "ko": "말뚝"
+    },
+    {
+      "en": "net",
+      "ko": "그물",
+      "image": "🥅"
+    },
+    {
+      "en": "ten",
+      "ko": "십"
+    },
+    {
+      "en": "get",
+      "ko": "얻다"
+    }
+  ]
+}

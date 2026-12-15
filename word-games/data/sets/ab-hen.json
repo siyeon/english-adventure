@@ -1,0 +1,60 @@
+{
+  "id": "ab-hen",
+  "title": "Hen",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "hen",
+      "ko": "암탉",
+      "image": "🐔"
+    },
+    {
+      "en": "hum",
+      "ko": "흥얼거리다"
+    },
+    {
+      "en": "men",
+      "ko": "남자들",
+      "image": "👬"
+    },
+    {
+      "en": "hug",
+      "ko": "포옹",
+      "image": "🤗"
+    }
+  ]
+}

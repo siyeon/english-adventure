@@ -1,0 +1,66 @@
+{
+  "id": "ab-cub",
+  "title": "Cub",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "cub",
+      "ko": "새끼곰",
+      "image": "🐻"
+    },
+    {
+      "en": "tub",
+      "ko": "욕조",
+      "image": "🛁"
+    },
+    {
+      "en": "hut",
+      "ko": "오두막",
+      "image": "🛖"
+    },
+    {
+      "en": "bug",
+      "ko": "벌레",
+      "image": "🐛"
+    },
+    {
+      "en": "mum",
+      "ko": "엄마",
+      "image": "👩"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "w-animals",
+  "title": "동물",
+  "gameType": "triple",
+  "category": "words",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "ko",
+      "answer": "image",
+      "say": [
+        "ko"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "ko",
+      "say": [
+        "ko"
+      ]
+    },
+    {
+      "prompt": "en",
+      "answer": "ko",
+      "say": [
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "prompt": "ko",
+      "answer": "en",
+      "say": [
+        "ko",
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "dog",
+      "ko": "개",
+      "image": "assets/img/words/dog.jpg"
+    },
+    {
+      "en": "cat",
+      "ko": "고양이",
+      "image": "assets/img/words/cat.png"
+    },
+    {
+      "en": "pig",
+      "ko": "돼지",
+      "image": "🐷"
+    },
+    {
+      "en": "cow",
+      "ko": "소",
+      "image": "🐮"
+    },
+    {
+      "en": "duck",
+      "ko": "오리",
+      "image": "🦆"
+    }
+  ]
+}

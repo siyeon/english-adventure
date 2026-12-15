@@ -1,0 +1,79 @@
+{
+  "id": "ab-kick",
+  "title": "Kick",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "cot",
+      "ko": "간이침대"
+    },
+    {
+      "en": "kit",
+      "ko": "도구세트"
+    },
+    {
+      "en": "kid",
+      "ko": "아이",
+      "image": "🧒"
+    },
+    {
+      "en": "can",
+      "ko": "깡통",
+      "image": "🥫"
+    },
+    {
+      "en": "cat",
+      "ko": "고양이",
+      "image": "assets/img/words/cat.png"
+    },
+    {
+      "en": "sock",
+      "ko": "양말",
+      "image": "🧦"
+    },
+    {
+      "en": "sack",
+      "ko": "자루",
+      "image": "🛍️"
+    },
+    {
+      "en": "kick",
+      "ko": "차다",
+      "image": "🦵"
+    }
+  ]
+}

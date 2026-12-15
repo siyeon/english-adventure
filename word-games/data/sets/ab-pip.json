@@ -1,0 +1,64 @@
+{
+  "id": "ab-pip",
+  "title": "Pip",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "sit",
+      "ko": "앉다",
+      "image": "🪑"
+    },
+    {
+      "en": "pat",
+      "ko": "쓰다듬다"
+    },
+    {
+      "en": "tap",
+      "ko": "수도꼭지",
+      "image": "🚰"
+    },
+    {
+      "en": "sip",
+      "ko": "홀짝이다",
+      "image": "🥤"
+    },
+    {
+      "en": "nap",
+      "ko": "낮잠"
+    }
+  ]
+}

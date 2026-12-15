@@ -1,0 +1,73 @@
+{
+  "id": "ab-lips",
+  "title": "Lips",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "log",
+      "ko": "통나무",
+      "image": "🪵"
+    },
+    {
+      "en": "lid",
+      "ko": "뚜껑"
+    },
+    {
+      "en": "bed",
+      "ko": "침대",
+      "image": "🛏️"
+    },
+    {
+      "en": "hug",
+      "ko": "포옹",
+      "image": "🤗"
+    },
+    {
+      "en": "nap",
+      "ko": "낮잠"
+    },
+    {
+      "en": "cot",
+      "ko": "간이침대"
+    },
+    {
+      "en": "lips",
+      "ko": "입술",
+      "image": "👄"
+    }
+  ]
+}

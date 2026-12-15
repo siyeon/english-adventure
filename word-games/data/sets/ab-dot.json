@@ -1,0 +1,81 @@
+{
+  "id": "ab-dot",
+  "title": "Dot",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "pop",
+      "ko": "펑"
+    },
+    {
+      "en": "cod",
+      "ko": "대구",
+      "image": "🐟"
+    },
+    {
+      "en": "cot",
+      "ko": "간이침대"
+    },
+    {
+      "en": "pot",
+      "ko": "냄비",
+      "image": "🍲"
+    },
+    {
+      "en": "cop",
+      "ko": "경찰",
+      "image": "👮"
+    },
+    {
+      "en": "pod",
+      "ko": "꼬투리"
+    },
+    {
+      "en": "top",
+      "ko": "꼭대기"
+    },
+    {
+      "en": "doc",
+      "ko": "의사",
+      "image": "🧑‍⚕️"
+    },
+    {
+      "en": "dot",
+      "ko": "점"
+    }
+  ]
+}

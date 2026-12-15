@@ -1,0 +1,60 @@
+{
+  "id": "ab-c-versus-k",
+  "title": "C Versus K",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "cat",
+      "ko": "고양이",
+      "image": "assets/img/words/cat.png"
+    },
+    {
+      "en": "cap",
+      "ko": "모자",
+      "image": "🧢"
+    },
+    {
+      "en": "kid",
+      "ko": "아이",
+      "image": "🧒"
+    },
+    {
+      "en": "kit",
+      "ko": "도구세트"
+    }
+  ]
+}

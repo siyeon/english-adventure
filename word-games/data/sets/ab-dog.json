@@ -1,0 +1,72 @@
+{
+  "id": "ab-dog",
+  "title": "Dog",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "go",
+      "ko": "가다"
+    },
+    {
+      "en": "got",
+      "ko": "얻었다"
+    },
+    {
+      "en": "pot",
+      "ko": "냄비",
+      "image": "🍲"
+    },
+    {
+      "en": "pod",
+      "ko": "꼬투리"
+    },
+    {
+      "en": "pop",
+      "ko": "펑"
+    },
+    {
+      "en": "dog",
+      "ko": "개",
+      "image": "assets/img/words/dog.jpg"
+    },
+    {
+      "en": "dig",
+      "ko": "파다",
+      "image": "⛏️"
+    }
+  ]
+}

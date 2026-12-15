@@ -1,0 +1,88 @@
+{
+  "id": "ab-cat",
+  "title": "Cat",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "cat",
+      "ko": "고양이",
+      "image": "assets/img/words/cat.png"
+    },
+    {
+      "en": "cod",
+      "ko": "대구",
+      "image": "🐟"
+    },
+    {
+      "en": "can",
+      "ko": "깡통",
+      "image": "🥫"
+    },
+    {
+      "en": "pat",
+      "ko": "쓰다듬다"
+    },
+    {
+      "en": "tap",
+      "ko": "수도꼭지",
+      "image": "🚰"
+    },
+    {
+      "en": "cap",
+      "ko": "모자",
+      "image": "🧢"
+    },
+    {
+      "en": "pan",
+      "ko": "냄비",
+      "image": "🍳"
+    },
+    {
+      "en": "tan",
+      "ko": "황갈색"
+    },
+    {
+      "en": "nap",
+      "ko": "낮잠"
+    },
+    {
+      "en": "dog",
+      "ko": "개",
+      "image": "assets/img/words/dog.jpg"
+    }
+  ]
+}

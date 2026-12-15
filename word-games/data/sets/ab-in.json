@@ -1,0 +1,76 @@
+{
+  "id": "ab-in",
+  "title": "In",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "sit",
+      "ko": "앉다",
+      "image": "🪑"
+    },
+    {
+      "en": "in",
+      "ko": "안에"
+    },
+    {
+      "en": "tin",
+      "ko": "깡통",
+      "image": "🥫"
+    },
+    {
+      "en": "nit",
+      "ko": "서캐"
+    },
+    {
+      "en": "nip",
+      "ko": "꼬집다"
+    },
+    {
+      "en": "tip",
+      "ko": "끝"
+    },
+    {
+      "en": "pit",
+      "ko": "구덩이"
+    },
+    {
+      "en": "pin",
+      "ko": "핀",
+      "image": "📌"
+    }
+  ]
+}

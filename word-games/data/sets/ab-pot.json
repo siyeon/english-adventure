@@ -1,0 +1,65 @@
+{
+  "id": "ab-pot",
+  "title": "Pot",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "dog",
+      "ko": "개",
+      "image": "assets/img/words/dog.jpg"
+    },
+    {
+      "en": "log",
+      "ko": "통나무",
+      "image": "🪵"
+    },
+    {
+      "en": "bog",
+      "ko": "늪"
+    },
+    {
+      "en": "fog",
+      "ko": "안개",
+      "image": "🌫️"
+    },
+    {
+      "en": "pot",
+      "ko": "냄비",
+      "image": "🍲"
+    }
+  ]
+}

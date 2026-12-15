@@ -1,0 +1,72 @@
+{
+  "id": "ab-bop",
+  "title": "Bop",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "bad",
+      "ko": "나쁜"
+    },
+    {
+      "en": "bug",
+      "ko": "벌레",
+      "image": "🐛"
+    },
+    {
+      "en": "bus",
+      "ko": "버스",
+      "image": "🚌"
+    },
+    {
+      "en": "big",
+      "ko": "큰"
+    },
+    {
+      "en": "bun",
+      "ko": "둥근빵"
+    },
+    {
+      "en": "bin",
+      "ko": "쓰레기통",
+      "image": "🗑️"
+    },
+    {
+      "en": "bop",
+      "ko": "가볍게치다"
+    }
+  ]
+}

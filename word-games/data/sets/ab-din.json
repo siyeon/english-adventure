@@ -1,0 +1,72 @@
+{
+  "id": "ab-din",
+  "title": "Din",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "sat",
+      "ko": "앉았다"
+    },
+    {
+      "en": "pat",
+      "ko": "쓰다듬다"
+    },
+    {
+      "en": "pad",
+      "ko": "패드"
+    },
+    {
+      "en": "pan",
+      "ko": "냄비",
+      "image": "🍳"
+    },
+    {
+      "en": "pin",
+      "ko": "핀",
+      "image": "📌"
+    },
+    {
+      "en": "tap",
+      "ko": "수도꼭지",
+      "image": "🚰"
+    },
+    {
+      "en": "din",
+      "ko": "소음"
+    }
+  ]
+}

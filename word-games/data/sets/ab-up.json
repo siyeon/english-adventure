@@ -1,0 +1,79 @@
+{
+  "id": "ab-up",
+  "title": "Up",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "up",
+      "ko": "위로"
+    },
+    {
+      "en": "cup",
+      "ko": "컵",
+      "image": "☕"
+    },
+    {
+      "en": "pup",
+      "ko": "강아지"
+    },
+    {
+      "en": "pop",
+      "ko": "펑"
+    },
+    {
+      "en": "sum",
+      "ko": "합계"
+    },
+    {
+      "en": "mug",
+      "ko": "머그잔",
+      "image": "🍵"
+    },
+    {
+      "en": "dug",
+      "ko": "팠다"
+    },
+    {
+      "en": "gum",
+      "ko": "껌"
+    },
+    {
+      "en": "mud",
+      "ko": "진흙"
+    }
+  ]
+}

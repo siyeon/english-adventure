@@ -1,0 +1,55 @@
+{
+  "id": "ab-man",
+  "title": "Man",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "man",
+      "ko": "남자",
+      "image": "👨"
+    },
+    {
+      "en": "mat",
+      "ko": "매트"
+    },
+    {
+      "en": "map",
+      "ko": "지도",
+      "image": "🗺️"
+    }
+  ]
+}

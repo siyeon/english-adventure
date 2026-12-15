@@ -1,0 +1,68 @@
+{
+  "id": "ab-fred",
+  "title": "Fred",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "fog",
+      "ko": "안개",
+      "image": "🌫️"
+    },
+    {
+      "en": "eat",
+      "ko": "먹다",
+      "image": "🍽️"
+    },
+    {
+      "en": "fun",
+      "ko": "재미"
+    },
+    {
+      "en": "fin",
+      "ko": "지느러미"
+    },
+    {
+      "en": "fen",
+      "ko": "습지"
+    },
+    {
+      "en": "fan",
+      "ko": "부채",
+      "image": "🪭"
+    }
+  ]
+}

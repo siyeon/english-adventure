@@ -1,0 +1,36 @@
+{
+  "id": "nb-add-2",
+  "title": "덧셈 2",
+  "gameType": "add",
+  "category": "numberblocks",
+  "defaults": {
+    "choices": 3
+  },
+  "items": [
+    {
+      "a": 3,
+      "b": 1,
+      "blank": "b"
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "blank": "sum"
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "blank": "b"
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "blank": "a"
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "blank": "sum"
+    }
+  ]
+}

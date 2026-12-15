@@ -1,0 +1,135 @@
+{
+  "id": "nb-11-20",
+  "title": "숫자 11~20",
+  "gameType": "triple",
+  "category": "numberblocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "ko",
+      "say": [
+        "ko"
+      ]
+    },
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "ko",
+      "answer": "image",
+      "say": [
+        "ko"
+      ]
+    },
+    {
+      "prompt": "en",
+      "answer": "ko",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "ko",
+      "answer": "en",
+      "say": [
+        "ko"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "eleven",
+      "ko": [
+        "십일",
+        "열하나"
+      ],
+      "image": "11"
+    },
+    {
+      "en": "twelve",
+      "ko": [
+        "십이",
+        "열둘"
+      ],
+      "image": "12"
+    },
+    {
+      "en": "thirteen",
+      "ko": [
+        "십삼",
+        "열셋"
+      ],
+      "image": "13"
+    },
+    {
+      "en": "fourteen",
+      "ko": [
+        "십사",
+        "열넷"
+      ],
+      "image": "14"
+    },
+    {
+      "en": "fifteen",
+      "ko": [
+        "십오",
+        "열다섯"
+      ],
+      "image": "15"
+    },
+    {
+      "en": "sixteen",
+      "ko": [
+        "십육",
+        "열여섯"
+      ],
+      "image": "16"
+    },
+    {
+      "en": "seventeen",
+      "ko": [
+        "십칠",
+        "열일곱"
+      ],
+      "image": "17"
+    },
+    {
+      "en": "eighteen",
+      "ko": [
+        "십팔",
+        "열여덟"
+      ],
+      "image": "18"
+    },
+    {
+      "en": "nineteen",
+      "ko": [
+        "십구",
+        "열아홉"
+      ],
+      "image": "19"
+    },
+    {
+      "en": "twenty",
+      "ko": [
+        "이십",
+        "스물"
+      ],
+      "image": "20"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ab-an-apple-a-day",
+  "title": "An Apple a Day",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "bag",
+      "ko": "가방",
+      "image": "👜"
+    },
+    {
+      "en": "ram",
+      "ko": "숫양",
+      "image": "🐏"
+    },
+    {
+      "en": "hat",
+      "ko": "모자",
+      "image": "🎩"
+    },
+    {
+      "en": "fan",
+      "ko": "부채",
+      "image": "🪭"
+    },
+    {
+      "en": "nap",
+      "ko": "낮잠"
+    }
+  ]
+}

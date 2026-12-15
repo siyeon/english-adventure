@@ -1,0 +1,36 @@
+{
+  "id": "nb-add-9",
+  "title": "덧셈 9",
+  "gameType": "add",
+  "category": "numberblocks",
+  "defaults": {
+    "choices": 3
+  },
+  "items": [
+    {
+      "a": 8,
+      "b": 3,
+      "blank": "b"
+    },
+    {
+      "a": 9,
+      "b": 2,
+      "blank": "a"
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "blank": "sum"
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "blank": "b"
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "blank": "a"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "nb-add-7",
+  "title": "덧셈 7",
+  "gameType": "add",
+  "category": "numberblocks",
+  "defaults": {
+    "choices": 3
+  },
+  "items": [
+    {
+      "a": 6,
+      "b": 4,
+      "blank": "b"
+    },
+    {
+      "a": 7,
+      "b": 3,
+      "blank": "a"
+    },
+    {
+      "a": 8,
+      "b": 2,
+      "blank": "sum"
+    },
+    {
+      "a": 9,
+      "b": 1,
+      "blank": "b"
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "blank": "b"
+    }
+  ]
+}

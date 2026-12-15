@@ -1,0 +1,58 @@
+{
+  "id": "ab-taps",
+  "title": "Taps",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "sat",
+      "ko": "앉았다"
+    },
+    {
+      "en": "pat",
+      "ko": "쓰다듬다"
+    },
+    {
+      "en": "tap",
+      "ko": "수도꼭지",
+      "image": "🚰"
+    },
+    {
+      "en": "taps",
+      "ko": "수도꼭지들"
+    }
+  ]
+}

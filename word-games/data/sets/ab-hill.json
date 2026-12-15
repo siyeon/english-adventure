@@ -1,0 +1,82 @@
+{
+  "id": "ab-hill",
+  "title": "Hill",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "tub",
+      "ko": "욕조",
+      "image": "🛁"
+    },
+    {
+      "en": "ill",
+      "ko": "아픈"
+    },
+    {
+      "en": "hill",
+      "ko": "언덕",
+      "image": "⛰️"
+    },
+    {
+      "en": "doll",
+      "ko": "인형",
+      "image": "🧸"
+    },
+    {
+      "en": "bell",
+      "ko": "종",
+      "image": "🔔"
+    },
+    {
+      "en": "mess",
+      "ko": "엉망"
+    },
+    {
+      "en": "miss",
+      "ko": "놓치다"
+    },
+    {
+      "en": "kiss",
+      "ko": "입맞춤",
+      "image": "💋"
+    },
+    {
+      "en": "off",
+      "ko": "꺼짐"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ab-top",
+  "title": "Top",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "top",
+      "ko": "꼭대기"
+    },
+    {
+      "en": "bug",
+      "ko": "벌레",
+      "image": "🐛"
+    },
+    {
+      "en": "bog",
+      "ko": "늪"
+    },
+    {
+      "en": "bag",
+      "ko": "가방",
+      "image": "👜"
+    },
+    {
+      "en": "beg",
+      "ko": "빌다",
+      "image": "🙏"
+    },
+    {
+      "en": "big",
+      "ko": "큰"
+    }
+  ]
+}

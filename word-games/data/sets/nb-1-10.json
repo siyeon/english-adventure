@@ -1,0 +1,135 @@
+{
+  "id": "nb-1-10",
+  "title": "숫자 1~10",
+  "gameType": "triple",
+  "category": "numberblocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "ko",
+      "say": [
+        "ko"
+      ]
+    },
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "ko",
+      "answer": "image",
+      "say": [
+        "ko"
+      ]
+    },
+    {
+      "prompt": "en",
+      "answer": "ko",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "ko",
+      "answer": "en",
+      "say": [
+        "ko"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "one",
+      "ko": [
+        "일",
+        "하나"
+      ],
+      "image": "1"
+    },
+    {
+      "en": "two",
+      "ko": [
+        "이",
+        "둘"
+      ],
+      "image": "2"
+    },
+    {
+      "en": "three",
+      "ko": [
+        "삼",
+        "셋"
+      ],
+      "image": "3"
+    },
+    {
+      "en": "four",
+      "ko": [
+        "사",
+        "넷"
+      ],
+      "image": "4"
+    },
+    {
+      "en": "five",
+      "ko": [
+        "오",
+        "다섯"
+      ],
+      "image": "5"
+    },
+    {
+      "en": "six",
+      "ko": [
+        "육",
+        "여섯"
+      ],
+      "image": "6"
+    },
+    {
+      "en": "seven",
+      "ko": [
+        "칠",
+        "일곱"
+      ],
+      "image": "7"
+    },
+    {
+      "en": "eight",
+      "ko": [
+        "팔",
+        "여덟"
+      ],
+      "image": "8"
+    },
+    {
+      "en": "nine",
+      "ko": [
+        "구",
+        "아홉"
+      ],
+      "image": "9"
+    },
+    {
+      "en": "ten",
+      "ko": [
+        "십",
+        "열"
+      ],
+      "image": "10"
+    }
+  ]
+}

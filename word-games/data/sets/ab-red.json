@@ -1,0 +1,65 @@
+{
+  "id": "ab-red",
+  "title": "Red",
+  "gameType": "triple",
+  "category": "alphablocks",
+  "defaults": {
+    "choices": 3
+  },
+  "directions": [
+    {
+      "prompt": "en",
+      "answer": "image",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "audio",
+      "answer": "en",
+      "say": [
+        "en"
+      ]
+    },
+    {
+      "prompt": "image",
+      "answer": "spell",
+      "say": [
+        "en"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "en": "rug",
+      "ko": "깔개",
+      "image": "🟫"
+    },
+    {
+      "en": "rod",
+      "ko": "막대",
+      "image": "🎣"
+    },
+    {
+      "en": "rag",
+      "ko": "걸레"
+    },
+    {
+      "en": "dig",
+      "ko": "파다",
+      "image": "⛏️"
+    },
+    {
+      "en": "red",
+      "ko": "빨강",
+      "image": "🟥"
+    }
+  ]
+}
