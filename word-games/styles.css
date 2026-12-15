@@ -116,3 +116,19 @@ img.letter { height: clamp(44px, 11vw, 76px); width: auto; object-fit: contain; 
 .add-num { font-size: clamp(48px, 12vw, 88px); font-weight: 800; color: #5b4636; }
 .add-q { font-size: clamp(64px, 16vw, 120px); font-weight: 800; color: #ef6c00; }
 .blocks { font-size: clamp(20px, 5vw, 34px); line-height: 1.1; max-width: min(38vw, 260px); word-break: break-all; }
+
+/* Landscape play: one question per viewport; menus retain normal scrolling. */
+@media (orientation:landscape) and (min-width:650px){
+body:has(.screen.play)>a,body:has(.screen.celebrate)>a{display:none!important}
+.screen.play{height:100dvh;min-height:0;padding:12px 20px;display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);grid-template-rows:48px minmax(0,1fr);gap:12px;align-items:center;justify-items:center;max-width:1200px;margin:auto}
+.play>.back-btn{grid-area:1/1;justify-self:start;align-self:center}.play>.progress{grid-area:1/2;justify-self:end}
+.play>.prompt,.play>.equation{grid-area:2/1;margin:0;min-width:0;max-width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px}
+.play>.choices{grid-area:2/2;align-self:stretch;align-content:center;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;margin:0;gap:12px;min-width:0}
+.play .choice{min-width:0;min-height:64px;height:clamp(65px,22dvh,145px);padding:8px;font-size:clamp(26px,5dvh,44px)}
+.play .choice:only-child,.play .choice:last-child:nth-child(odd){grid-column:1/-1}
+.play .media.big{font-size:clamp(85px,27dvh,170px)}.play img.media.big{width:100%;max-width:280px;max-height:44dvh}.play .media.choice{font-size:clamp(42px,13dvh,90px)}.play img.media.choice{width:100%;height:100%;max-height:17dvh}
+.play .prompt .en-word{width:100%}.play .prompt .en-word img.letter{height:clamp(44px,13dvh,94px);max-width:24%}.play .choice .en-word img.letter{height:clamp(32px,8dvh,62px);max-width:24%}.play .letter-text,.play .choice .letter-text,.play .prompt .letter-text{font-size:clamp(24px,7dvh,45px)}
+.play .speak-btn{width:56px;height:56px;margin:0}.play .big-speak{width:112px;height:112px;font-size:56px}
+.play.spell{grid-template-rows:48px minmax(0,1fr) minmax(0,1fr)}.play.spell>.prompt{grid-area:2/1/4/2}.play .blanks{grid-area:2/2;margin:0;align-self:end}.play .tiles{grid-area:3/2;margin:0;align-self:start}.play .blank,.play .tile{min-width:48px;min-height:48px;width:clamp(48px,10dvh,72px);height:clamp(48px,10dvh,72px);padding:3px}.play .blank img.letter,.play .tile img.letter{height:100%;max-width:100%}.play .tiles,.play .blanks{gap:6px}
+.play .equation{gap:7px}.play .add-num,.play .op,.play .add-q{font-size:clamp(28px,7dvh,50px)}.play .blocks{font-size:clamp(15px,3dvh,22px);max-width:90px}.screen.celebrate{min-height:100dvh;padding:10px}.celebrate .confetti{font-size:100px}
+}
