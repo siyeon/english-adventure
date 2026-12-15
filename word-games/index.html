@@ -6,8 +6,8 @@
     <title>단어게임</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body><a href="../index.html#words" style="display:block;padding:12px;color:#234;font-weight:bold;background:white">← English Adventure</a>
+  <body style="visibility:hidden"><a href="../index.html#words" style="display:block;padding:12px;color:#234;font-weight:bold;background:white">← English Adventure</a>
     <div id="app"></div>
-    <script type="module" src="app.js"></script>
+    <script src="../identity.js?v=7"></script><script>EAIdentity.then(x=>{if(x)import("./app.js?v=7")})</script>
   </body>
 </html>

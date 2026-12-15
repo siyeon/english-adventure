@@ -63,7 +63,7 @@ export function renderCategory(root, ctx, catId) {
   }
   root.querySelector('.back-btn').onclick = () => ctx.goHome();
 
-  // 완료한 세트 재플레이: 확인 후 다시 하기
+  // 수행한 세트 재플레이: 확인 후 다시 하기
   function askReplay(setId) {
     ctx.audio.unlock();
     const backdrop = document.createElement('div');

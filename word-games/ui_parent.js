@@ -32,7 +32,7 @@ export async function renderParent(root, ctx) {
     const used = (progress.daily && progress.daily.date === todayStr() && progress.daily.counts[cat.id]) || 0;
     const done = ((progress.completed && progress.completed[cat.id]) || []).length;
     const p = document.createElement('p');
-    p.textContent = `${cat.title}: 오늘 ${used}/6 세트, 완료 ${done}/${cat.sets.length}`;
+    p.textContent = `${cat.title}: 오늘 ${used}/6 세트, 수행 ${done}/${cat.sets.length}`;
     status.appendChild(p);
   });
 

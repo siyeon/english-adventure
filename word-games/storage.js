@@ -1,5 +1,5 @@
 // storage.js — 진행 상태 localStorage 저장/로드.
-const KEY = 'word-games-progress';
+const KEY = window.EA.key('word-games');
 
 export function emptyProgress() {
   return { completed: {}, daily: { date: '', counts: {} } };
