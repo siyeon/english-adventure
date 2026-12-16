@@ -23,7 +23,7 @@ if (window.speechSynthesis) {
 // 텍스트에서 언어 추정(숫자/한글→ko, 알파벳→en).
 function guessLang(text) {
   if (/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(text)) return 'ko-KR';
-  if (/[a-zA-Z]/.test(text)) return 'en-US';
+  if (/^[0-9]+$/.test(text) || /[a-zA-Z]/.test(text)) return 'en-US';
   return 'ko-KR';
 }
 
@@ -58,30 +58,50 @@ export function chime() {
   });
 }
 
-export function speak(text, lang) {
-  if (!window.speechSynthesis) return;
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(String(text));
-  u.lang = lang || guessLang(String(text));
-  const v = voices.find((vv) => vv.lang && vv.lang.slice(0, 2) === u.lang.slice(0, 2));
-  if (v) u.voice = v;
-  window.speechSynthesis.speak(u);
+// Prefer an exact US English voice rather than the first English dialect.
+function selectVoice(lang) {
+  loadVoices();
+  const norm = x => String(x || '').replace(/_/g, '-').toLowerCase();
+  const target = norm(lang);
+  const exact = voices.filter(v => norm(v.lang) === target);
+  const candidates = exact.length ? exact : voices.filter(v => norm(v.lang).split('-')[0] === target.split('-')[0]);
+  const score = v => (/premium|enhanced|natural|neural/i.test(v.name) ? 8 : 0) + (v.localService ? 4 : 0) + (/samantha|ava|allison|susan|joanna/i.test(v.name) ? 2 : 0);
+  return candidates.sort((a,b) => score(b)-score(a))[0];
 }
-
-// 여러 언어를 순서대로 발음. langs는 ['en'] / ['ko'] / ['en','ko'] 등. item[lang]을 읽는다(배열이면 첫 값).
+function utterance(text, lang) {
+  const value = String(text).trim();
+  const isolatedEnglishWord = lang.toLowerCase().startsWith('en') && /^[a-z]+$/i.test(value);
+  // Treat standalone vocabulary as a complete utterance, not a weak form in a sentence.
+  const u = new SpeechSynthesisUtterance(isolatedEnglishWord ? value + '.' : value);
+  u.lang = lang;
+  u.rate = isolatedEnglishWord ? 0.82 : (lang.toLowerCase().startsWith('en') ? 0.90 : 1);
+  u.pitch = 1;
+  u.volume = 1;
+  const v = selectVoice(lang);
+  if (v) u.voice = v;
+  return u;
+}
+let activeUtterances = [], speechEpoch=0;
+function playSpeech(entries) {
+  const synth=window.speechSynthesis; const epoch=++speechEpoch;
+  window.EAAudio?.cancel(); if(synth) synth.cancel();
+  function next(i){if(epoch!==speechEpoch||i>=entries.length)return;
+    const [text,lang]=entries[i];const advance=()=>next(i+1);
+    const fallback=()=>{if(epoch!==speechEpoch)return;if(!synth)return advance();const u=utterance(text,lang);activeUtterances=[u];u.onend=u.onerror=advance;synth.speak(u);};
+    if(!lang.toLowerCase().startsWith('en')||!window.EAAudio?.play(text,advance,fallback))fallback();
+  }next(0);
+}
+export function speak(text, lang) {
+  if (String(text).trim()) playSpeech([[text,lang || guessLang(String(text))]]);
+}
 export function sayLangs(item, langs) {
-  if (!window.speechSynthesis) return;
-  window.speechSynthesis.cancel();
-  (langs || []).forEach((lang) => {
+  const entries = [];
+  for (const lang of langs || []) {
     const raw = item[lang];
     const text = Array.isArray(raw) ? raw[0] : raw;
-    if (!text) return;
-    const u = new SpeechSynthesisUtterance(String(text));
-    u.lang = lang === 'en' ? 'en-US' : 'ko-KR';
-    const v = voices.find((vv) => vv.lang && vv.lang.slice(0, 2) === u.lang.slice(0, 2));
-    if (v) u.voice = v;
-    window.speechSynthesis.speak(u); // 큐잉(중간 cancel 없음)
-  });
+    if (text) entries.push([text,lang === 'en' ? 'en-US' : 'ko-KR']);
+  }
+  playSpeech(entries);
 }
 
 

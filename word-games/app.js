@@ -1,6 +1,6 @@
 // app.js — 부트스트랩 + 라우팅.
 import { loadProgress, saveProgress } from './storage.js';
-import * as audio from './audio.js';
+import * as audio from './audio.js?v=11';
 import { renderHome, renderCategory } from './ui_home.js';
 import { renderPlay } from './ui_play.js';
 import { renderParent } from './ui_parent.js';
